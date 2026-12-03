@@ -56,8 +56,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cta-btn{display:inline-block;background:#ffd400;color:#111;font-weight:700;font-size:12.5px;padding:10px 15px;border-radius:24px;text-decoration:none;text-transform:uppercase;letter-spacing:.2px;line-height:1.15}
 
   /* ── [VIEWERS] ── */
-  .viewers{text-align:center;font-size:16px;margin-top:16px}
-  .viewers b{color:var(--red);font-weight:700}
+  /* ── [FOOTER] ── */
+  .site-footer{background:#1a1a1a;color:#999;font-size:11px;text-align:center;padding:28px 16px 20px;margin-top:32px;line-height:1.6}
+  .site-footer .footer-brand{color:#ccc;font-weight:700;font-size:13px;margin-bottom:6px}
+  .site-footer .footer-disclaimer{max-width:360px;margin:10px auto}
+  .site-footer .footer-links{margin-top:10px}
+  .site-footer .footer-links a{color:#888;text-decoration:underline;margin:0 8px}
+  .site-footer .footer-links a:hover{color:#ccc}
 
   /* ── [CTA COMPRAR] ── */
   .cta-comprar-wrap{text-align:center;margin:20px auto 0;max-width:400px}
@@ -122,8 +127,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div style="width:100%;max-width:400px;margin:0 auto">
     <vturb-smartplayer id="vid-6b10bc4e162f3a4ffd626632" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/65eee9f4-ec2d-46b0-a2b3-9b1ecf0653c2/players/6b10bc4e162f3a4ffd626632/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
     </div>
-
-    <p class="viewers"><b id="viewers">430</b> personas están mirando ahora.</p>
 
     <!-- [CTA] botão de compra estático — visível para crawlers -->
     <div class="cta-comprar-wrap">
@@ -230,20 +233,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </div><!-- /.device -->
 
-<script>
-  (function(){
-    var el=document.getElementById('viewers'); if(!el) return;
-    var n=Math.floor(Math.random()*201)+450, MAX=1600;
-    el.textContent=n;
-    function tick(){
-      n += 1+Math.floor(Math.random()*4);
-      if(n>=MAX){ el.textContent=MAX; return; }
-      el.textContent=n;
-      setTimeout(tick, 2000+Math.floor(Math.random()*2500));
-    }
-    setTimeout(tick, 1500);
-  })();
-</script>
+<footer class="site-footer">
+  <p class="footer-brand">Salud y Bienestar</p>
+  <p class="footer-disclaimer">Este sitio no está asociado, respaldado ni patrocinado por Facebook, Instagram ni Meta Platforms, Inc. Los resultados pueden variar de persona a persona.</p>
+  <div class="footer-links">
+    <a href="privacidad/">Privacidad</a>
+    <a href="terminos/">Términos</a>
+    <a href="reembolso/">Reembolso</a>
+  </div>
+  <p style="margin-top:10px">&copy; 2024 Salud y Bienestar. Todos los derechos reservados.</p>
+</footer>
 <script>
 (function(){
   document.querySelectorAll('#fb-comments like').forEach(function(el){
